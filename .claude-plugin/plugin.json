@@ -1,0 +1,5 @@
+{
+  "name": "design-md",
+  "description": "Generate, validate, and preview DESIGN.md design system files — the design counterpart to AGENTS.md. Extract a design system from an existing codebase, author one from a brief, lint it with the official @google/design.md CLI, and render a visual HTML style guide.",
+  "version": "0.1.0"
+}

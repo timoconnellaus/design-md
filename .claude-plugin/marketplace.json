@@ -1,0 +1,13 @@
+{
+  "name": "design-md",
+  "owner": {
+    "name": "Tim O'Connell"
+  },
+  "plugins": [
+    {
+      "name": "design-md",
+      "source": "./",
+      "description": "Generate, validate, and preview DESIGN.md design system files — extract from a codebase or author from a brief, lint with the official @google/design.md CLI, render an HTML style guide."
+    }
+  ]
+}
